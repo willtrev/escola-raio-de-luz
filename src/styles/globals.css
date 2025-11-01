@@ -1,19 +1,32 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
   --font-sans: var(--font-plus-jakarta);
 }
 
-@theme inline {
-  --color-background: var(--background);
+@theme {
+  --color-background: #fffcf2;
   --color-foreground: var(--foreground);
+  /* === Text Colors === */
+  --color-primary: #1D70B6; /* Azul - header principal */
+  --color-secondary: #000000; /* Preto - subtítulos e coloros */
+  --color-contrast: #ffffff; /* Branco - hero, botões, cards */
+  --color-footer: #142E159E; /* Cinza/azulado só para infos do footer */
+  /* === Background Colors === */
+  --color-body: #fffcf2; /* Background geral */
+  --color-surface: #FFFEFD; /* Cards e header */
+  /* === Button Colors === */
+  --color-hero-btn: #E8780A;
+  --color-btn: #BDE0FE;
 }
 
 
 body {
-  background: var(--background);
+  background: var(--color-body);
   color: var(--foreground);
   font-family: var(--font-plus-jakarta);
+}
+
+html {
+  scroll-behavior: smooth;
 }
