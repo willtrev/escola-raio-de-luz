@@ -5,6 +5,7 @@ export const School = () => {
     <section id="school" className="p-16">
       <div className="flex flex-row items-center justify-center gap-[62px]">
         <div className="flex flex-col gap-6">
+          <div className="w-[94px] h-1 bg-hero-btn rounded-[20px]" />
           <h2 className="text-5xl text-primary">
             <strong>Escola Maternal Raio de Luz</strong> seu futuro começa aqui!
           </h2>

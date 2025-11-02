@@ -8,6 +8,7 @@ export const Map = () => {
       allowFullScreen={false}
       loading="lazy"
       referrerPolicy="no-referrer-when-downgrade"
+      className="pt-16"
     ></iframe>
   );
 };
